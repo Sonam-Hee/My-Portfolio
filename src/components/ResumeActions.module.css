@@ -1,0 +1,44 @@
+.group {
+  display: inline-flex;
+  align-items: stretch;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s var(--ease);
+}
+
+.group:hover {
+  border-color: var(--text);
+  transform: translateY(-1px);
+}
+
+.part {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+
+.part:first-child {
+  padding-left: 20px;
+}
+
+.part:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.part:focus-visible {
+  outline-offset: -3px;
+  border-radius: 999px;
+}
+
+.download {
+  gap: 6px;
+  padding-right: 20px;
+  border-left: 1px solid var(--border-strong);
+}
